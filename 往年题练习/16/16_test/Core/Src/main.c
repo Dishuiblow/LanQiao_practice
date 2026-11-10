@@ -95,6 +95,8 @@ int main(void)
 	LCD_Clear(Blue);
 	LCD_SetBackColor(Black);
 	LCD_SetTextColor(White);
+
+  page_init();
   /* USER CODE END 2 */
 
   /* Infinite loop */
@@ -102,8 +104,8 @@ int main(void)
   while (1)
   {
     /* USER CODE END WHILE */
-		LED_Show(2,1);
 		key_scan();
+    page_init();
     /* USER CODE BEGIN 3 */
   }
   /* USER CODE END 3 */

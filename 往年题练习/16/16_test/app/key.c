@@ -19,7 +19,8 @@ void key_scan(void)
 		{
 			if (B1_laststate == 1 && B1_state == 0)
 			{
-				LED_Show(1,1);
+				page = 1;
+				//lcd_show(1,0);
 			}
 			B1_laststate = B1_state;
 		}
@@ -32,7 +33,8 @@ void key_scan(void)
 		{
 			if (B2_laststate == 1 && B2_state == 0)
 			{
-				LED_Show(1,0);
+				page = 1;
+				//LCD_SHOW(1,0);
 			}
 			B2_laststate = B2_state;
 		}

@@ -62,6 +62,8 @@ virtualFolder:
         - path: ../app/key.h
         - path: ../app/lcd.c
         - path: ../app/lcd.h
+        - path: page.c
+        - path: page.h
       folders: []
 dependenceList: []
 outDir: build
@@ -82,6 +84,7 @@ targets:
         - .cmsis/include
         - RTE/_16_test
         - ../app
+        - .
       libList: []
     excludeList:
       - <virtual_root>/LCD

@@ -13,5 +13,6 @@
 #include "key.h"
 #include "lcd.h"
 #include "adc.h"
+#include "page.h"
 
 #endif
