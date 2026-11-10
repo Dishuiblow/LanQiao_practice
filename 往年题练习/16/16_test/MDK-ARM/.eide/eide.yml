@@ -81,8 +81,10 @@ targets:
         - ../Drivers/CMSIS/Include
         - .cmsis/include
         - RTE/_16_test
+        - ../app
       libList: []
-    excludeList: []
+    excludeList:
+      - <virtual_root>/LCD
     settings:
       debugger: cortex-debug
     toolchain: AC5
@@ -204,4 +206,14 @@ targets:
         bin: ""
         interface: stlink
         target: stm32f1x
-    uploader: OpenOCD
+      STLink:
+        address: "0x08000000"
+        bin: ""
+        elFile: None
+        optionBytes: .eide/16_test.st.option.bytes.ini
+        otherCmds: ""
+        proType: SWD
+        resetMode: default
+        runAfterProgram: true
+        speed: 4000
+    uploader: STLink
