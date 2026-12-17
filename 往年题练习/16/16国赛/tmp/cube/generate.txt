@@ -1,0 +1,3 @@
+config load D:/蓝桥杯练习/往年题练习/16/16国赛/tmp/cube/16_test/16_test.ioc
+project generate D:/蓝桥杯练习/往年题练习/16/16国赛/tmp/cube/16_test
+exit

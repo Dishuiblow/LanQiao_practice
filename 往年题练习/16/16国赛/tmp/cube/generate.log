@@ -1,0 +1,515 @@
+log4j user configuration file not found: C:\Users\CodexSandboxOnline/.stm32cubemx/log4j2.xml
+Configure log4j with default settings from jar:file:/D:/STM32CubeMX/STM32CubeMX.exe!/log4j/log4j2.stm32cubemx.xml
+2026-12-16 15:46:38,606 [INFO] MicroXplorer:98 - [MX] MX Start == 6629472097000
+2026-12-16 15:46:38,613 [INFO] MicroXplorer:653 - Detected Java Version = 21.0.10
+2026-12-16 15:46:38,615 [INFO] ApplicationProperties:184 - Using Application install path: D:\STM32CubeMX
+2026-12-16 15:46:38,658 [INFO] DbMcusXml:78 - Set database path to: D:\STM32CubeMX\\db\/mcu/
+2026-12-16 15:46:38,659 [INFO] ApiDb:274 - Set plugin database path to: D:\STM32CubeMX\\db\/plugins/boardmanager/
+2026-12-16 15:46:38,660 [WARN] ApiDb:259 - Overriding images path with different value:  => D:\STM32CubeMX\\db\/plugins/mcufinder/images/
+2026-12-16 15:46:38,669 [INFO] McuFinderGlobals:63 - Set McuFinder mode to 1 (CubeMX integrated)
+2026-12-16 15:46:45,257 [WARN] ApiFinderProperties:113 - C:\Users\CodexSandboxOnline\.stmcufinder\plugins\mcufinder\mcu\mcuFinder.mfd doesn't exist
+2026-12-16 15:46:45,260 [INFO] ApiDb:250 - Set database path to: C:\Users\CodexSandboxOnline\.stmcufinder\plugins\mcufinder//mcu/
+2026-12-16 15:46:45,261 [INFO] DbMcusAds:125 - Set database path to: C:\Users\CodexSandboxOnline\.stmcufinder\plugins\mcufinder//mcu/
+2026-12-16 15:46:56,360 [INFO] CrossReferenceDbSqlite:203 - Set database path to: C:\Users\CodexSandboxOnline\.stmcufinder\plugins\mcufinder//mcu/cs/
+2026-12-16 15:46:56,609 [INFO] RulesReader:64 - Compatibility file has been processed (337 Rules)
+2026-12-16 15:46:56,709 [INFO] STM32CubeMX:60 - Starting STM32CubeMX
+Dec 16, 2026 3:46:58 PM java.util.prefs.WindowsPreferences <init>
+WARNING: Could not open/create prefs root node Software\JavaSoft\Prefs at root 0xffffffff80000001. Windows RegCreateKeyEx(...) returned error code 5.
+Dec 16, 2026 3:46:58 PM java.util.prefs.WindowsPreferences WindowsRegOpenKey1
+WARNING: Trying to recreate Windows registry node Software\JavaSoft\Prefs at root 0xffffffff80000001.
+Dec 16, 2026 3:46:58 PM java.util.prefs.WindowsPreferences openKey
+WARNING: Could not open windows registry node Software\JavaSoft\Prefs at root 0xffffffff80000001. Windows RegOpenKey(...) returned error code 2.
+Dec 16, 2026 3:46:59 PM java.util.prefs.WindowsPreferences WindowsRegOpenKey1
+WARNING: Trying to recreate Windows registry node Software\JavaSoft\Prefs at root 0xffffffff80000001.
+Dec 16, 2026 3:46:59 PM java.util.prefs.WindowsPreferences openKey
+WARNING: Could not open windows registry node Software\JavaSoft\Prefs at root 0xffffffff80000001. Windows RegOpenKey(...) returned error code 2.
+Dec 16, 2026 3:46:59 PM java.util.prefs.WindowsPreferences WindowsRegOpenKey1
+WARNING: Trying to recreate Windows registry node Software\JavaSoft\Prefs\stm_microxplorer at root 0xffffffff80000001.
+Dec 16, 2026 3:46:59 PM java.util.prefs.WindowsPreferences openKey
+WARNING: Could not open windows registry node Software\JavaSoft\Prefs\stm_microxplorer at root 0xffffffff80000001. Windows RegOpenKey(...) returned error code 2.
+Dec 16, 2026 3:46:59 PM java.util.prefs.WindowsPreferences WindowsRegOpenKey1
+WARNING: Trying to recreate Windows registry node Software\JavaSoft\Prefs\stm_microxplorer at root 0xffffffff80000001.
+Dec 16, 2026 3:46:59 PM java.util.prefs.WindowsPreferences openKey
+WARNING: Could not open windows registry node Software\JavaSoft\Prefs\stm_microxplorer at root 0xffffffff80000001. Windows RegOpenKey(...) returned error code 2.
+Dec 16, 2026 3:47:08 PM java.util.prefs.WindowsPreferences WindowsRegOpenKey1
+WARNING: Trying to recreate Windows registry node Software\JavaSoft\Prefs\stm_microxplorer at root 0xffffffff80000001.
+Dec 16, 2026 3:47:08 PM java.util.prefs.WindowsPreferences openKey
+WARNING: Could not open windows registry node Software\JavaSoft\Prefs\stm_microxplorer at root 0xffffffff80000001. Windows RegOpenKey(...) returned error code 2.
+Dec 16, 2026 3:47:08 PM java.util.prefs.WindowsPreferences WindowsRegOpenKey1
+WARNING: Trying to recreate Windows registry node Software\JavaSoft\Prefs\stm_microxplorer at root 0xffffffff80000001.
+Dec 16, 2026 3:47:08 PM java.util.prefs.WindowsPreferences openKey
+WARNING: Could not open windows registry node Software\JavaSoft\Prefs\stm_microxplorer at root 0xffffffff80000001. Windows RegOpenKey(...) returned error code 2.
+2026-12-16 15:47:08,216 [INFO] MainPanel:275 - HeapMemory: 58720256
+2026-12-16 15:47:08,356 [INFO] MainFrame:149 - AppUserModelID : STM32CubeMX.6.18.0-RC3
+Dec 16, 2026 3:47:08 PM java.util.prefs.WindowsPreferences WindowsRegOpenKey1
+WARNING: Trying to recreate Windows registry node Software\JavaSoft\Prefs\stm_microxplorer at root 0xffffffff80000001.
+Dec 16, 2026 3:47:08 PM java.util.prefs.WindowsPreferences openKey
+WARNING: Could not open windows registry node Software\JavaSoft\Prefs\stm_microxplorer at root 0xffffffff80000001. Windows RegOpenKey(...) returned error code 2.
+Dec 16, 2026 3:47:08 PM java.util.prefs.WindowsPreferences WindowsRegOpenKey1
+WARNING: Trying to recreate Windows registry node Software\JavaSoft\Prefs\stm_microxplorer at root 0xffffffff80000001.
+Dec 16, 2026 3:47:08 PM java.util.prefs.WindowsPreferences openKey
+WARNING: Could not open windows registry node Software\JavaSoft\Prefs\stm_microxplorer at root 0xffffffff80000001. Windows RegOpenKey(...) returned error code 2.
+2026-12-16 15:47:09,108 [INFO] DbMcusXml:78 - Set database path to: D:\STM32CubeMX\\db\/mcu/
+2026-12-16 15:47:09,109 [INFO] ApiDb:274 - Set plugin database path to: D:\STM32CubeMX\\db\/plugins/boardmanager/
+2026-12-16 15:47:09,109 [INFO] ApiDb:261 - Set plugin images path to: D:\STM32CubeMX\\db\/plugins/mcufinder/images/
+2026-12-16 15:47:09,115 [WARN] DbFile:41 - Overriding database path with different value: C:\Users\CodexSandboxOnline\.stmcufinder\plugins\mcufinder/ => C:\Users\CodexSandboxOnline\.stmcufinder\plugins\mcufinder
+2026-12-16 15:47:09,115 [INFO] ApiDb:250 - Set database path to: C:\Users\CodexSandboxOnline\.stmcufinder\plugins\mcufinder//mcu/
+2026-12-16 15:47:09,116 [WARN] DbFile:41 - Overriding database path with different value: C:\Users\CodexSandboxOnline\.stmcufinder\plugins\mcufinder/ => C:\Users\CodexSandboxOnline\.stmcufinder\plugins\mcufinder
+2026-12-16 15:47:09,116 [INFO] DbMcusAds:125 - Set database path to: C:\Users\CodexSandboxOnline\.stmcufinder\plugins\mcufinder//mcu/
+2026-12-16 15:47:09,116 [WARN] DbFile:41 - Overriding database path with different value: C:\Users\CodexSandboxOnline\.stmcufinder\plugins\mcufinder/ => C:\Users\CodexSandboxOnline\.stmcufinder\plugins\mcufinder
+2026-12-16 15:47:09,116 [WARN] DbFile:41 - Overriding database path with different value: C:\Users\CodexSandboxOnline\.stmcufinder\plugins\mcufinder/ => C:\Users\CodexSandboxOnline\.stmcufinder\plugins\mcufinder
+2026-12-16 15:47:20,219 [INFO] CrossReferenceDbSqlite:203 - Set database path to: C:\Users\CodexSandboxOnline\.stmcufinder\plugins\mcufinder//mcu/cs/
+Dec 16, 2026 3:47:20 PM java.util.prefs.WindowsPreferences WindowsRegOpenKey1
+WARNING: Trying to recreate Windows registry node Software\JavaSoft\Prefs\stm_microxplorer at root 0xffffffff80000001.
+Dec 16, 2026 3:47:20 PM java.util.prefs.WindowsPreferences openKey
+WARNING: Could not open windows registry node Software\JavaSoft\Prefs\stm_microxplorer at root 0xffffffff80000001. Windows RegOpenKey(...) returned error code 2.
+Dec 16, 2026 3:47:20 PM java.util.prefs.WindowsPreferences WindowsRegOpenKey1
+WARNING: Trying to recreate Windows registry node Software\JavaSoft\Prefs\stm_microxplorer at root 0xffffffff80000001.
+Dec 16, 2026 3:47:20 PM java.util.prefs.WindowsPreferences openKey
+WARNING: Could not open windows registry node Software\JavaSoft\Prefs\stm_microxplorer at root 0xffffffff80000001. Windows RegOpenKey(...) returned error code 2.
+2026-12-16 15:47:20,288 [INFO] ApplicationProperties:184 - Using Application install path: D:\STM32CubeMX
+2026-12-16 15:47:20,292 [INFO] PluginManage:196 - Search for loadable plugins [exclusion list=, ]
+2026-12-16 15:47:20,300 [INFO] PluginManage:310 - Check plugin analytics
+Dec 16, 2026 3:47:20 PM java.util.prefs.WindowsPreferences WindowsRegOpenKey1
+WARNING: Trying to recreate Windows registry node Software\JavaSoft\Prefs at root 0xffffffff80000001.
+Dec 16, 2026 3:47:20 PM java.util.prefs.WindowsPreferences openKey
+WARNING: Could not open windows registry node Software\JavaSoft\Prefs at root 0xffffffff80000001. Windows RegOpenKey(...) returned error code 2.
+Dec 16, 2026 3:47:20 PM java.util.prefs.WindowsPreferences WindowsRegOpenKey1
+WARNING: Trying to recreate Windows registry node Software\JavaSoft\Prefs\com at root 0xffffffff80000001.
+Dec 16, 2026 3:47:20 PM java.util.prefs.WindowsPreferences openKey
+WARNING: Could not open windows registry node Software\JavaSoft\Prefs\com at root 0xffffffff80000001. Windows RegOpenKey(...) returned error code 2.
+Dec 16, 2026 3:47:20 PM java.util.prefs.WindowsPreferences WindowsRegOpenKey1
+WARNING: Trying to recreate Windows registry node Software\JavaSoft\Prefs\com\st at root 0xffffffff80000001.
+Dec 16, 2026 3:47:20 PM java.util.prefs.WindowsPreferences openKey
+WARNING: Could not open windows registry node Software\JavaSoft\Prefs\com\st at root 0xffffffff80000001. Windows RegOpenKey(...) returned error code 2.
+Dec 16, 2026 3:47:20 PM java.util.prefs.WindowsPreferences WindowsRegOpenKey1
+WARNING: Trying to recreate Windows registry node Software\JavaSoft\Prefs\com\st\library at root 0xffffffff80000001.
+Dec 16, 2026 3:47:20 PM java.util.prefs.WindowsPreferences openKey
+WARNING: Could not open windows registry node Software\JavaSoft\Prefs\com\st\library at root 0xffffffff80000001. Windows RegOpenKey(...) returned error code 2.
+Dec 16, 2026 3:47:20 PM java.util.prefs.WindowsPreferences WindowsRegOpenKey1
+WARNING: Trying to recreate Windows registry node Software\JavaSoft\Prefs\com\st\library\analyticscore at root 0xffffffff80000001.
+Dec 16, 2026 3:47:20 PM java.util.prefs.WindowsPreferences openKey
+WARNING: Could not open windows registry node Software\JavaSoft\Prefs\com\st\library\analyticscore at root 0xffffffff80000001. Windows RegOpenKey(...) returned error code 2.
+Dec 16, 2026 3:47:20 PM java.util.prefs.WindowsPreferences WindowsRegOpenKey1
+WARNING: Trying to recreate Windows registry node Software\JavaSoft\Prefs\com\st\library\analyticscore at root 0xffffffff80000001.
+Dec 16, 2026 3:47:20 PM java.util.prefs.WindowsPreferences openKey
+WARNING: Could not open windows registry node Software\JavaSoft\Prefs\com\st\library\analyticscore at root 0xffffffff80000001. Windows RegOpenKey(...) returned error code 2.
+Dec 16, 2026 3:47:21 PM java.util.prefs.WindowsPreferences WindowsRegOpenKey1
+WARNING: Trying to recreate Windows registry node Software\JavaSoft\Prefs\com\st\library\analyticscore at root 0xffffffff80000001.
+Dec 16, 2026 3:47:21 PM java.util.prefs.WindowsPreferences openKey
+WARNING: Could not open windows registry node Software\JavaSoft\Prefs\com\st\library\analyticscore at root 0xffffffff80000001. Windows RegOpenKey(...) returned error code 2.
+Dec 16, 2026 3:47:21 PM java.util.prefs.WindowsPreferences WindowsRegOpenKey1
+WARNING: Trying to recreate Windows registry node Software\JavaSoft\Prefs\com\st\library\analyticscore at root 0xffffffff80000001.
+Dec 16, 2026 3:47:21 PM java.util.prefs.WindowsPreferences openKey
+WARNING: Could not open windows registry node Software\JavaSoft\Prefs\com\st\library\analyticscore at root 0xffffffff80000001. Windows RegOpenKey(...) returned error code 2.
+Dec 16, 2026 3:47:21 PM java.util.prefs.WindowsPreferences WindowsRegOpenKey1
+WARNING: Trying to recreate Windows registry node Software\JavaSoft\Prefs\com\st\library\analyticscore at root 0xffffffff80000001.
+Dec 16, 2026 3:47:21 PM java.util.prefs.WindowsPreferences openKey
+WARNING: Could not open windows registry node Software\JavaSoft\Prefs\com\st\library\analyticscore at root 0xffffffff80000001. Windows RegOpenKey(...) returned error code 2.
+Dec 16, 2026 3:47:21 PM java.util.prefs.WindowsPreferences WindowsRegOpenKey1
+WARNING: Trying to recreate Windows registry node Software\JavaSoft\Prefs\com\st\library\analyticscore at root 0xffffffff80000001.
+Dec 16, 2026 3:47:21 PM java.util.prefs.WindowsPreferences openKey
+WARNING: Could not open windows registry node Software\JavaSoft\Prefs\com\st\library\analyticscore at root 0xffffffff80000001. Windows RegOpenKey(...) returned error code 2.
+Dec 16, 2026 3:47:21 PM java.util.prefs.WindowsPreferences WindowsRegOpenKey1
+WARNING: Trying to recreate Windows registry node Software\JavaSoft\Prefs\com\st\library\analyticscore at root 0xffffffff80000001.
+Dec 16, 2026 3:47:21 PM java.util.prefs.WindowsPreferences openKey
+WARNING: Could not open windows registry node Software\JavaSoft\Prefs\com\st\library\analyticscore at root 0xffffffff80000001. Windows RegOpenKey(...) returned error code 2.
+2026-12-16 15:47:21,193 [INFO] AnalyticsPlugin:253 - Accepted Software Licenses: 
+Dec 16, 2026 3:47:21 PM java.util.prefs.WindowsPreferences WindowsRegOpenKey1
+WARNING: Trying to recreate Windows registry node Software\JavaSoft\Prefs\com\st\library\analyticscore at root 0xffffffff80000001.
+Dec 16, 2026 3:47:21 PM java.util.prefs.WindowsPreferences openKey
+WARNING: Could not open windows registry node Software\JavaSoft\Prefs\com\st\library\analyticscore at root 0xffffffff80000001. Windows RegOpenKey(...) returned error code 2.
+2026-12-16 15:47:21,197 [INFO] AnalyticsPlugin:255 - Accepted CMSIS Pack Licenses: 
+Dec 16, 2026 3:47:21 PM java.util.prefs.WindowsPreferences WindowsRegOpenKey1
+WARNING: Trying to recreate Windows registry node Software\JavaSoft\Prefs\com\st\library\analyticscore at root 0xffffffff80000001.
+Dec 16, 2026 3:47:21 PM java.util.prefs.WindowsPreferences openKey
+WARNING: Could not open windows registry node Software\JavaSoft\Prefs\com\st\library\analyticscore at root 0xffffffff80000001. Windows RegOpenKey(...) returned error code 2.
+2026-12-16 15:47:21,199 [INFO] AnalyticsPlugin:257 - Accepted Firmware Licenses: 
+Dec 16, 2026 3:47:21 PM java.util.prefs.WindowsPreferences WindowsRegOpenKey1
+WARNING: Trying to recreate Windows registry node Software\JavaSoft\Prefs\com\st\library\analyticscore at root 0xffffffff80000001.
+Dec 16, 2026 3:47:21 PM java.util.prefs.WindowsPreferences openKey
+WARNING: Could not open windows registry node Software\JavaSoft\Prefs\com\st\library\analyticscore at root 0xffffffff80000001. Windows RegOpenKey(...) returned error code 2.
+Dec 16, 2026 3:47:21 PM java.util.prefs.WindowsPreferences WindowsRegOpenKey1
+WARNING: Trying to recreate Windows registry node Software\JavaSoft\Prefs\com\st\library\analyticscore at root 0xffffffff80000001.
+Dec 16, 2026 3:47:21 PM java.util.prefs.WindowsPreferences openKey
+WARNING: Could not open windows registry node Software\JavaSoft\Prefs\com\st\library\analyticscore at root 0xffffffff80000001. Windows RegOpenKey(...) returned error code 2.
+2026-12-16 15:47:21,209 [INFO] PluginManage:359 - Loaded plugin analytics (category:tool,tabindex:-1)
+2026-12-16 15:47:21,209 [INFO] PluginManage:310 - Check plugin cadmodel
+2026-12-16 15:47:21,220 [INFO] CADModel:93 - Init CAD model plugin
+2026-12-16 15:47:21,221 [INFO] PluginManage:359 - Loaded plugin cadmodel (category:power,tabindex:5)
+2026-12-16 15:47:21,222 [INFO] PluginManage:310 - Check plugin clock
+2026-12-16 15:47:21,249 [INFO] PluginManage:359 - Loaded plugin clock (category:base,tabindex:2)
+2026-12-16 15:47:21,249 [INFO] PluginManage:310 - Check plugin ddr
+2026-12-16 15:47:21,259 [INFO] PluginManage:359 - Loaded plugin ddr (category:tool,tabindex:6)
+2026-12-16 15:47:21,260 [INFO] PluginManage:310 - Check plugin filemanager
+Dec 16, 2026 3:47:21 PM java.util.prefs.WindowsPreferences WindowsRegOpenKey1
+WARNING: Trying to recreate Windows registry node Software\JavaSoft\Prefs\stm32_microxplorer at root 0xffffffff80000001.
+Dec 16, 2026 3:47:21 PM java.util.prefs.WindowsPreferences openKey
+WARNING: Could not open windows registry node Software\JavaSoft\Prefs\stm32_microxplorer at root 0xffffffff80000001. Windows RegOpenKey(...) returned error code 2.
+Dec 16, 2026 3:47:21 PM java.util.prefs.WindowsPreferences WindowsRegOpenKey1
+WARNING: Trying to recreate Windows registry node Software\JavaSoft\Prefs\stm32_microxplorer at root 0xffffffff80000001.
+Dec 16, 2026 3:47:21 PM java.util.prefs.WindowsPreferences openKey
+WARNING: Could not open windows registry node Software\JavaSoft\Prefs\stm32_microxplorer at root 0xffffffff80000001. Windows RegOpenKey(...) returned error code 2.
+Dec 16, 2026 3:47:21 PM java.util.prefs.WindowsPreferences WindowsRegOpenKey1
+WARNING: Trying to recreate Windows registry node Software\JavaSoft\Prefs\stm32_microxplorer at root 0xffffffff80000001.
+Dec 16, 2026 3:47:21 PM java.util.prefs.WindowsPreferences openKey
+WARNING: Could not open windows registry node Software\JavaSoft\Prefs\stm32_microxplorer at root 0xffffffff80000001. Windows RegOpenKey(...) returned error code 2.
+2026-12-16 15:47:21,751 [INFO] PluginManage:359 - Loaded plugin filemanager (category:base,tabindex:10)
+2026-12-16 15:47:21,752 [INFO] PluginManage:310 - Check plugin ipmanager
+2026-12-16 15:47:21,798 [INFO] PluginManage:359 - Loaded plugin ipmanager (category:base,tabindex:5)
+2026-12-16 15:47:21,799 [INFO] PluginManage:310 - Check plugin lpbam
+2026-12-16 15:47:21,835 [INFO] PluginManage:359 - Loaded plugin lpbam (category:base,tabindex:0)
+2026-12-16 15:47:21,836 [INFO] PluginManage:310 - Check plugin memorymap
+2026-12-16 15:47:21,916 [INFO] PluginManage:359 - Loaded plugin memorymap (category:base,tabindex:4)
+2026-12-16 15:47:21,916 [INFO] PluginManage:310 - Check plugin pinoutandconfiguration
+2026-12-16 15:47:21,944 [INFO] PluginManage:359 - Loaded plugin pinoutandconfiguration (category:base,tabindex:1)
+2026-12-16 15:47:21,957 [INFO] PluginManage:310 - Check plugin pinoutconfig
+Dec 16, 2026 3:47:22 PM java.util.prefs.WindowsPreferences WindowsRegOpenKey1
+WARNING: Trying to recreate Windows registry node Software\JavaSoft\Prefs\stm_microxplorer at root 0xffffffff80000001.
+Dec 16, 2026 3:47:22 PM java.util.prefs.WindowsPreferences openKey
+WARNING: Could not open windows registry node Software\JavaSoft\Prefs\stm_microxplorer at root 0xffffffff80000001. Windows RegOpenKey(...) returned error code 2.
+Dec 16, 2026 3:47:22 PM java.util.prefs.WindowsPreferences WindowsRegOpenKey1
+WARNING: Trying to recreate Windows registry node Software\JavaSoft\Prefs\stm_microxplorer at root 0xffffffff80000001.
+Dec 16, 2026 3:47:22 PM java.util.prefs.WindowsPreferences openKey
+WARNING: Could not open windows registry node Software\JavaSoft\Prefs\stm_microxplorer at root 0xffffffff80000001. Windows RegOpenKey(...) returned error code 2.
+Dec 16, 2026 3:47:22 PM java.util.prefs.WindowsPreferences WindowsRegOpenKey1
+WARNING: Trying to recreate Windows registry node Software\JavaSoft\Prefs\stm_microxplorer at root 0xffffffff80000001.
+Dec 16, 2026 3:47:22 PM java.util.prefs.WindowsPreferences openKey
+WARNING: Could not open windows registry node Software\JavaSoft\Prefs\stm_microxplorer at root 0xffffffff80000001. Windows RegOpenKey(...) returned error code 2.
+Dec 16, 2026 3:47:22 PM java.util.prefs.WindowsPreferences WindowsRegOpenKey1
+WARNING: Trying to recreate Windows registry node Software\JavaSoft\Prefs\stm_microxplorer at root 0xffffffff80000001.
+Dec 16, 2026 3:47:22 PM java.util.prefs.WindowsPreferences openKey
+WARNING: Could not open windows registry node Software\JavaSoft\Prefs\stm_microxplorer at root 0xffffffff80000001. Windows RegOpenKey(...) returned error code 2.
+Dec 16, 2026 3:47:22 PM java.util.prefs.WindowsPreferences WindowsRegOpenKey1
+WARNING: Trying to recreate Windows registry node Software\JavaSoft\Prefs\stm_microxplorer at root 0xffffffff80000001.
+Dec 16, 2026 3:47:22 PM java.util.prefs.WindowsPreferences openKey
+WARNING: Could not open windows registry node Software\JavaSoft\Prefs\stm_microxplorer at root 0xffffffff80000001. Windows RegOpenKey(...) returned error code 2.
+Dec 16, 2026 3:47:22 PM java.util.prefs.WindowsPreferences WindowsRegOpenKey1
+WARNING: Trying to recreate Windows registry node Software\JavaSoft\Prefs\stm_microxplorer at root 0xffffffff80000001.
+Dec 16, 2026 3:47:22 PM java.util.prefs.WindowsPreferences openKey
+WARNING: Could not open windows registry node Software\JavaSoft\Prefs\stm_microxplorer at root 0xffffffff80000001. Windows RegOpenKey(...) returned error code 2.
+Dec 16, 2026 3:47:22 PM java.util.prefs.WindowsPreferences WindowsRegOpenKey1
+WARNING: Trying to recreate Windows registry node Software\JavaSoft\Prefs\stm_microxplorer at root 0xffffffff80000001.
+Dec 16, 2026 3:47:22 PM java.util.prefs.WindowsPreferences openKey
+WARNING: Could not open windows registry node Software\JavaSoft\Prefs\stm_microxplorer at root 0xffffffff80000001. Windows RegOpenKey(...) returned error code 2.
+Dec 16, 2026 3:47:22 PM java.util.prefs.WindowsPreferences WindowsRegOpenKey1
+WARNING: Trying to recreate Windows registry node Software\JavaSoft\Prefs\stm32_microxplorer at root 0xffffffff80000001.
+Dec 16, 2026 3:47:22 PM java.util.prefs.WindowsPreferences openKey
+WARNING: Could not open windows registry node Software\JavaSoft\Prefs\stm32_microxplorer at root 0xffffffff80000001. Windows RegOpenKey(...) returned error code 2.
+Dec 16, 2026 3:47:22 PM java.util.prefs.WindowsPreferences WindowsRegOpenKey1
+WARNING: Trying to recreate Windows registry node Software\JavaSoft\Prefs\stm32_microxplorer at root 0xffffffff80000001.
+Dec 16, 2026 3:47:22 PM java.util.prefs.WindowsPreferences openKey
+WARNING: Could not open windows registry node Software\JavaSoft\Prefs\stm32_microxplorer at root 0xffffffff80000001. Windows RegOpenKey(...) returned error code 2.
+2026-12-16 15:47:22,178 [WARN] SupportedApi:132 - Cannot load RTOS API schema: s4s-elt-must-match.1: The content of 'definitions' must match (annotation?, (simpleType | complexType)?, (unique | key | keyref)*)). A problem was found starting at: attribute.
+2026-12-16 15:47:22,877 [INFO] PluginManage:359 - Loaded plugin pinoutconfig (category:base,tabindex:0)
+2026-12-16 15:47:22,878 [INFO] PluginManage:310 - Check plugin power
+2026-12-16 15:47:22,911 [INFO] PluginManage:359 - Loaded plugin power (category:power,tabindex:4)
+2026-12-16 15:47:22,922 [INFO] PluginManage:310 - Check plugin projectmanager
+2026-12-16 15:47:23,072 [INFO] PluginManage:359 - Loaded plugin projectmanager (category:projectmanager,tabindex:4)
+2026-12-16 15:47:23,073 [INFO] PluginManage:310 - Check plugin rif
+2026-12-16 15:47:23,106 [INFO] PluginManage:359 - Loaded plugin rif (category:base,tabindex:3)
+2026-12-16 15:47:23,107 [INFO] PluginManage:310 - Check plugin thirdparty
+2026-12-16 15:47:23,378 [WARN] IntegrityCheckThread:84 - waiting for thirdparty lock release [integrity check]
+2026-12-16 15:47:23,379 [INFO] IntegrityCheckThread:86 - entering critical section [integrity check]
+2026-12-16 15:47:23,379 [INFO] PluginManage:359 - Loaded plugin thirdparty (category:base,tabindex:-1)
+2026-12-16 15:47:23,379 [INFO] ThirdPartyUpdaterWithRetryManager:70 - Updater plugin not ready yet. [1/15]
+2026-12-16 15:47:23,379 [INFO] PluginManage:310 - Check plugin tools
+2026-12-16 15:47:23,389 [INFO] PluginManage:359 - Loaded plugin tools (category:base,tabindex:7)
+2026-12-16 15:47:23,390 [INFO] PluginManage:310 - Check plugin tutovideos
+2026-12-16 15:47:23,509 [INFO] PluginManage:359 - Loaded plugin tutovideos (category:base,tabindex:-1)
+2026-12-16 15:47:23,510 [INFO] PluginManage:310 - Check plugin updater
+2026-12-16 15:47:23,562 [INFO] PluginManage:359 - Loaded plugin updater (category:base,tabindex:12)
+2026-12-16 15:47:23,562 [INFO] PluginManage:310 - Check plugin usernotification
+2026-12-16 15:47:23,581 [INFO] UserNotification:110 - Init UserNotification plugin
+2026-12-16 15:47:23,581 [INFO] PluginManage:359 - Loaded plugin usernotification (category:base,tabindex:19)
+2026-12-16 15:47:23,582 [INFO] PluginManage:283 - PluginManage : Loaded plugins [18]
+Dec 16, 2026 3:47:24 PM java.util.prefs.WindowsPreferences WindowsRegOpenKey1
+WARNING: Trying to recreate Windows registry node Software\JavaSoft\Prefs\stm32_microxplorer at root 0xffffffff80000001.
+Dec 16, 2026 3:47:24 PM java.util.prefs.WindowsPreferences openKey
+WARNING: Could not open windows registry node Software\JavaSoft\Prefs\stm32_microxplorer at root 0xffffffff80000001. Windows RegOpenKey(...) returned error code 2.
+2026-12-16 15:47:24,276 [INFO] PinOutPanel:1500 - setPackage(No Configuration,No Configuration)
+2026-12-16 15:47:24,576 [INFO] CADModel:153 - CPN selected for project level
+2026-12-16 15:47:24,577 [INFO] CADModel:102 - Register for checkConnection events
+2026-12-16 15:47:24,608 [INFO] IPUIPlugin:83 - create IPUIPlugin
+2026-12-16 15:47:24,608 [INFO] PluginManager:220 - loadIPPluginJar : add adc
+2026-12-16 15:47:24,613 [INFO] IPUIPlugin:83 - create IPUIPlugin
+2026-12-16 15:47:24,613 [INFO] PluginManager:220 - loadIPPluginJar : add aes
+2026-12-16 15:47:24,618 [INFO] IPUIPlugin:83 - create IPUIPlugin
+2026-12-16 15:47:24,618 [INFO] PluginManager:220 - loadIPPluginJar : add can
+2026-12-16 15:47:24,624 [INFO] IPUIPlugin:83 - create IPUIPlugin
+2026-12-16 15:47:24,624 [INFO] PluginManager:220 - loadIPPluginJar : add comp
+2026-12-16 15:47:24,628 [INFO] IPUIPlugin:83 - create IPUIPlugin
+2026-12-16 15:47:24,628 [INFO] PluginManager:220 - loadIPPluginJar : add cryp
+2026-12-16 15:47:24,643 [INFO] IPUIPlugin:83 - create IPUIPlugin
+2026-12-16 15:47:24,647 [INFO] PluginManager:220 - loadIPPluginJar : add ddr_ctrl_phy
+2026-12-16 15:47:24,652 [INFO] IPUIPlugin:83 - create IPUIPlugin
+2026-12-16 15:47:24,653 [INFO] PluginManager:220 - loadIPPluginJar : add dfsdm
+2026-12-16 15:47:24,669 [INFO] IPUIPlugin:83 - create IPUIPlugin
+2026-12-16 15:47:24,670 [INFO] PluginManager:220 - loadIPPluginJar : add dma
+2026-12-16 15:47:24,673 [INFO] IPUIPlugin:83 - create IPUIPlugin
+2026-12-16 15:47:24,674 [INFO] PluginManager:220 - loadIPPluginJar : add dma3
+2026-12-16 15:47:24,678 [INFO] IPUIPlugin:83 - create IPUIPlugin
+2026-12-16 15:47:24,678 [INFO] PluginManager:220 - loadIPPluginJar : add extmemmanager
+2026-12-16 15:47:24,681 [INFO] IPUIPlugin:83 - create IPUIPlugin
+2026-12-16 15:47:24,681 [INFO] PluginManager:220 - loadIPPluginJar : add fatfs
+2026-12-16 15:47:24,686 [INFO] IPUIPlugin:83 - create IPUIPlugin
+2026-12-16 15:47:24,686 [INFO] PluginManager:220 - loadIPPluginJar : add fmc
+2026-12-16 15:47:24,694 [INFO] IPUIPlugin:83 - create IPUIPlugin
+2026-12-16 15:47:24,695 [INFO] PluginManager:220 - loadIPPluginJar : add freertos
+2026-12-16 15:47:24,698 [INFO] IPUIPlugin:83 - create IPUIPlugin
+2026-12-16 15:47:24,698 [INFO] PluginManager:220 - loadIPPluginJar : add genericplugin
+2026-12-16 15:47:24,701 [INFO] IPUIPlugin:83 - create IPUIPlugin
+2026-12-16 15:47:24,702 [INFO] PluginManager:220 - loadIPPluginJar : add gfxmmu
+2026-12-16 15:47:24,707 [INFO] IPUIPlugin:83 - create IPUIPlugin
+2026-12-16 15:47:24,707 [INFO] PluginManager:220 - loadIPPluginJar : add gic
+2026-12-16 15:47:24,712 [INFO] IPUIPlugin:83 - create IPUIPlugin
+2026-12-16 15:47:24,712 [INFO] PluginManager:220 - loadIPPluginJar : add gpio
+2026-12-16 15:47:24,717 [INFO] IPUIPlugin:83 - create IPUIPlugin
+2026-12-16 15:47:24,717 [INFO] PluginManager:220 - loadIPPluginJar : add gtzc
+2026-12-16 15:47:24,724 [INFO] IPUIPlugin:83 - create IPUIPlugin
+2026-12-16 15:47:24,724 [INFO] PluginManager:220 - loadIPPluginJar : add hash
+2026-12-16 15:47:24,734 [INFO] IPUIPlugin:83 - create IPUIPlugin
+2026-12-16 15:47:24,735 [INFO] PluginManager:220 - loadIPPluginJar : add hsp_engine
+2026-12-16 15:47:24,739 [INFO] IPUIPlugin:83 - create IPUIPlugin
+2026-12-16 15:47:24,740 [INFO] PluginManager:220 - loadIPPluginJar : add i2c
+2026-12-16 15:47:24,743 [INFO] IPUIPlugin:83 - create IPUIPlugin
+2026-12-16 15:47:24,743 [INFO] PluginManager:220 - loadIPPluginJar : add i2s
+2026-12-16 15:47:24,746 [INFO] IPUIPlugin:83 - create IPUIPlugin
+2026-12-16 15:47:24,747 [INFO] PluginManager:220 - loadIPPluginJar : add i3c
+2026-12-16 15:47:24,751 [INFO] IPUIPlugin:83 - create IPUIPlugin
+2026-12-16 15:47:24,751 [INFO] PluginManager:220 - loadIPPluginJar : add ipddr
+2026-12-16 15:47:24,763 [INFO] IPUIPlugin:83 - create IPUIPlugin
+2026-12-16 15:47:24,764 [INFO] PluginManager:220 - loadIPPluginJar : add linkedlist
+2026-12-16 15:47:24,770 [INFO] IPUIPlugin:83 - create IPUIPlugin
+2026-12-16 15:47:24,771 [INFO] PluginManager:220 - loadIPPluginJar : add lorawan
+2026-12-16 15:47:24,778 [INFO] IPUIPlugin:83 - create IPUIPlugin
+2026-12-16 15:47:24,779 [INFO] PluginManager:220 - loadIPPluginJar : add ltdc
+2026-12-16 15:47:24,791 [INFO] IPUIPlugin:83 - create IPUIPlugin
+2026-12-16 15:47:24,791 [INFO] PluginManager:220 - loadIPPluginJar : add mdma
+2026-12-16 15:47:24,802 [INFO] IPUIPlugin:83 - create IPUIPlugin
+2026-12-16 15:47:24,802 [INFO] PluginManager:220 - loadIPPluginJar : add nvic
+2026-12-16 15:47:24,808 [INFO] IPUIPlugin:83 - create IPUIPlugin
+2026-12-16 15:47:24,809 [INFO] PluginManager:220 - loadIPPluginJar : add opamp
+2026-12-16 15:47:24,821 [INFO] IPUIPlugin:83 - create IPUIPlugin
+2026-12-16 15:47:24,822 [INFO] PluginManager:220 - loadIPPluginJar : add openamp
+2026-12-16 15:47:24,836 [INFO] IPUIPlugin:83 - create IPUIPlugin
+2026-12-16 15:47:24,837 [INFO] PluginManager:220 - loadIPPluginJar : add pdm2pcm
+2026-12-16 15:47:24,852 [INFO] IPUIPlugin:83 - create IPUIPlugin
+2026-12-16 15:47:24,857 [INFO] PluginManager:220 - loadIPPluginJar : add plateformsettings
+2026-12-16 15:47:24,864 [INFO] IPUIPlugin:83 - create IPUIPlugin
+2026-12-16 15:47:24,864 [INFO] PluginManager:220 - loadIPPluginJar : add quadspi
+2026-12-16 15:47:24,882 [INFO] IPUIPlugin:83 - create IPUIPlugin
+2026-12-16 15:47:24,883 [INFO] PluginManager:220 - loadIPPluginJar : add radio
+2026-12-16 15:47:24,907 [INFO] IPUIPlugin:83 - create IPUIPlugin
+2026-12-16 15:47:24,907 [INFO] PluginManager:220 - loadIPPluginJar : add resmgrutility
+2026-12-16 15:47:24,914 [INFO] IPUIPlugin:83 - create IPUIPlugin
+2026-12-16 15:47:24,915 [INFO] PluginManager:220 - loadIPPluginJar : add sai
+2026-12-16 15:47:24,923 [INFO] IPUIPlugin:83 - create IPUIPlugin
+2026-12-16 15:47:24,923 [INFO] PluginManager:220 - loadIPPluginJar : add spi
+2026-12-16 15:47:24,936 [INFO] IPUIPlugin:83 - create IPUIPlugin
+2026-12-16 15:47:24,936 [INFO] PluginManager:220 - loadIPPluginJar : add stm32_wpan
+2026-12-16 15:47:24,944 [INFO] IPUIPlugin:83 - create IPUIPlugin
+2026-12-16 15:47:24,944 [INFO] PluginManager:220 - loadIPPluginJar : add tim
+2026-12-16 15:47:24,951 [INFO] IPUIPlugin:83 - create IPUIPlugin
+2026-12-16 15:47:24,951 [INFO] PluginManager:220 - loadIPPluginJar : add touchsensing
+2026-12-16 15:47:24,956 [INFO] IPUIPlugin:83 - create IPUIPlugin
+2026-12-16 15:47:24,956 [INFO] PluginManager:220 - loadIPPluginJar : add tracer_emb
+2026-12-16 15:47:24,962 [INFO] IPUIPlugin:83 - create IPUIPlugin
+2026-12-16 15:47:24,962 [INFO] PluginManager:220 - loadIPPluginJar : add ts
+2026-12-16 15:47:24,967 [INFO] IPUIPlugin:83 - create IPUIPlugin
+2026-12-16 15:47:24,969 [INFO] PluginManager:220 - loadIPPluginJar : add tsc
+2026-12-16 15:47:24,972 [INFO] IPUIPlugin:83 - create IPUIPlugin
+2026-12-16 15:47:24,973 [INFO] PluginManager:220 - loadIPPluginJar : add ucpd
+2026-12-16 15:47:24,979 [INFO] IPUIPlugin:83 - create IPUIPlugin
+2026-12-16 15:47:24,979 [INFO] PluginManager:220 - loadIPPluginJar : add usart
+2026-12-16 15:47:25,001 [INFO] IPUIPlugin:83 - create IPUIPlugin
+2026-12-16 15:47:25,002 [INFO] PluginManager:220 - loadIPPluginJar : add usbx
+Dec 16, 2026 3:47:25 PM java.util.prefs.WindowsPreferences WindowsRegOpenKey1
+WARNING: Trying to recreate Windows registry node Software\JavaSoft\Prefs\stm_microxplorer at root 0xffffffff80000001.
+Dec 16, 2026 3:47:25 PM java.util.prefs.WindowsPreferences openKey
+WARNING: Could not open windows registry node Software\JavaSoft\Prefs\stm_microxplorer at root 0xffffffff80000001. Windows RegOpenKey(...) returned error code 2.
+2026-12-16 15:47:25,074 [INFO] Updater:1136 - Updater Version found : 6.18.0
+2026-12-16 15:47:25,101 [INFO] ApplicationProperties:184 - Using Application install path: D:\STM32CubeMX
+2026-12-16 15:47:25,335 [INFO] MainUpdater:528 - Copy updater definitions from MX database
+2026-12-16 15:47:25,521 [INFO] MainUpdater:561 - Copy flag file definitions from MX database
+2026-12-16 15:47:25,528 [INFO] MainUpdater:577 - Copy thirdparty index definitions from MX database
+2026-12-16 15:47:25,537 [INFO] MainUpdater:596 - Copy default thirdparty db definitions from MX database
+2026-12-16 15:47:25,543 [INFO] MainUpdater:611 - Copy default prmisIds.json from MX database
+2026-12-16 15:47:26,390 [INFO] ThirdPartyUpdaterWithRetryManager:70 - Updater plugin not ready yet. [2/15]
+2026-12-16 15:47:29,396 [INFO] ThirdPartyUpdaterWithRetryManager:70 - Updater plugin not ready yet. [3/15]
+2026-12-16 15:47:32,404 [INFO] ThirdPartyUpdaterWithRetryManager:70 - Updater plugin not ready yet. [4/15]
+2026-12-16 15:47:35,412 [INFO] ThirdPartyUpdaterWithRetryManager:70 - Updater plugin not ready yet. [5/15]
+2026-12-16 15:47:37,893 [INFO] MainUpdater:2878 - connection check result : 10
+2026-12-16 15:47:37,894 [INFO] MainUpdater:3610 - Updater definition file requires update
+2026-12-16 15:47:37,900 [INFO] MainUpdater:287 - Updater Check For Update Now.
+2026-12-16 15:47:37,900 [INFO] MicroXplorer:498 - Change Database Version : DB.6.0.180
+2026-12-16 15:47:38,099 [INFO] ServerAccessManage:452 - Complete download http(s) 200
+2026-12-16 15:47:38,102 [INFO] ServerAccessManage:509 - Download File updaters.zip
+2026-12-16 15:47:38,146 [INFO] RulesReader:64 - Compatibility file has been processed (337 Rules)
+2026-12-16 15:47:38,196 [INFO] RulesReader:64 - Compatibility file has been processed (337 Rules)
+2026-12-16 15:47:38,238 [INFO] CADModel:153 - CPN selected for project level
+2026-12-16 15:47:38,238 [INFO] CADModel:102 - Register for checkConnection events
+2026-12-16 15:47:38,415 [INFO] FileExtend:248 - Unzip File : updaters.zip
+2026-12-16 15:47:38,417 [INFO] FileExtend:263 - Standard Zip Deflate
+2026-12-16 15:47:38,426 [WARN] MainUpdater:1211 - Updater busy. Cannot search thirdparties
+2026-12-16 15:47:38,426 [INFO] ThirdPartyUpdaterWithRetryManager:96 - Updater plugin is busy. [1/15]
+Dec 16, 2026 3:47:38 PM java.util.prefs.WindowsPreferences WindowsRegOpenKey1
+WARNING: Trying to recreate Windows registry node Software\JavaSoft\Prefs\com\st\library\analyticscore at root 0xffffffff80000001.
+Dec 16, 2026 3:47:38 PM java.util.prefs.WindowsPreferences openKey
+WARNING: Could not open windows registry node Software\JavaSoft\Prefs\com\st\library\analyticscore at root 0xffffffff80000001. Windows RegOpenKey(...) returned error code 2.
+Dec 16, 2026 3:47:38 PM java.util.prefs.WindowsPreferences WindowsRegOpenKey1
+WARNING: Trying to recreate Windows registry node Software\JavaSoft\Prefs\com\st\library\analyticscore at root 0xffffffff80000001.
+Dec 16, 2026 3:47:38 PM java.util.prefs.WindowsPreferences openKey
+WARNING: Could not open windows registry node Software\JavaSoft\Prefs\com\st\library\analyticscore at root 0xffffffff80000001. Windows RegOpenKey(...) returned error code 2.
+Dec 16, 2026 3:47:38 PM java.util.prefs.WindowsPreferences WindowsRegOpenKey1
+WARNING: Trying to recreate Windows registry node Software\JavaSoft\Prefs\com\st\library\analyticscore at root 0xffffffff80000001.
+Dec 16, 2026 3:47:38 PM java.util.prefs.WindowsPreferences openKey
+WARNING: Could not open windows registry node Software\JavaSoft\Prefs\com\st\library\analyticscore at root 0xffffffff80000001. Windows RegOpenKey(...) returned error code 2.
+Dec 16, 2026 3:47:38 PM java.util.prefs.WindowsPreferences WindowsRegOpenKey1
+WARNING: Trying to recreate Windows registry node Software\JavaSoft\Prefs\com\st\library\analyticscore at root 0xffffffff80000001.
+Dec 16, 2026 3:47:38 PM java.util.prefs.WindowsPreferences openKey
+WARNING: Could not open windows registry node Software\JavaSoft\Prefs\com\st\library\analyticscore at root 0xffffffff80000001. Windows RegOpenKey(...) returned error code 2.
+Dec 16, 2026 3:47:38 PM java.util.prefs.WindowsPreferences WindowsRegOpenKey1
+WARNING: Trying to recreate Windows registry node Software\JavaSoft\Prefs\com\st\library\analyticscore at root 0xffffffff80000001.
+Dec 16, 2026 3:47:38 PM java.util.prefs.WindowsPreferences openKey
+WARNING: Could not open windows registry node Software\JavaSoft\Prefs\com\st\library\analyticscore at root 0xffffffff80000001. Windows RegOpenKey(...) returned error code 2.
+Dec 16, 2026 3:47:38 PM java.util.prefs.WindowsPreferences WindowsRegOpenKey1
+WARNING: Trying to recreate Windows registry node Software\JavaSoft\Prefs\com\st\library\analyticscore at root 0xffffffff80000001.
+Dec 16, 2026 3:47:38 PM java.util.prefs.WindowsPreferences openKey
+WARNING: Could not open windows registry node Software\JavaSoft\Prefs\com\st\library\analyticscore at root 0xffffffff80000001. Windows RegOpenKey(...) returned error code 2.
+Dec 16, 2026 3:47:38 PM java.util.prefs.WindowsPreferences WindowsRegOpenKey1
+WARNING: Trying to recreate Windows registry node Software\JavaSoft\Prefs\stm_microxplorer at root 0xffffffff80000001.
+Dec 16, 2026 3:47:38 PM java.util.prefs.WindowsPreferences openKey
+WARNING: Could not open windows registry node Software\JavaSoft\Prefs\stm_microxplorer at root 0xffffffff80000001. Windows RegOpenKey(...) returned error code 2.
+Dec 16, 2026 3:47:38 PM java.util.prefs.WindowsPreferences WindowsRegOpenKey1
+WARNING: Trying to recreate Windows registry node Software\JavaSoft\Prefs\stm_microxplorer at root 0xffffffff80000001.
+Dec 16, 2026 3:47:38 PM java.util.prefs.WindowsPreferences openKey
+WARNING: Could not open windows registry node Software\JavaSoft\Prefs\stm_microxplorer at root 0xffffffff80000001. Windows RegOpenKey(...) returned error code 2.
+Dec 16, 2026 3:47:38 PM java.util.prefs.WindowsPreferences WindowsRegOpenKey1
+WARNING: Trying to recreate Windows registry node Software\JavaSoft\Prefs\stm_microxplorer at root 0xffffffff80000001.
+Dec 16, 2026 3:47:38 PM java.util.prefs.WindowsPreferences openKey
+WARNING: Could not open windows registry node Software\JavaSoft\Prefs\stm_microxplorer at root 0xffffffff80000001. Windows RegOpenKey(...) returned error code 2.
+Dec 16, 2026 3:47:38 PM java.util.prefs.WindowsPreferences WindowsRegOpenKey1
+WARNING: Trying to recreate Windows registry node Software\JavaSoft\Prefs\stm_microxplorer at root 0xffffffff80000001.
+Dec 16, 2026 3:47:38 PM java.util.prefs.WindowsPreferences openKey
+WARNING: Could not open windows registry node Software\JavaSoft\Prefs\stm_microxplorer at root 0xffffffff80000001. Windows RegOpenKey(...) returned error code 2.
+2026-12-16 15:47:38,818 [INFO] CADModel:153 - CPN selected for project level
+2026-12-16 15:47:38,818 [INFO] CADModel:102 - Register for checkConnection events
+Dec 16, 2026 3:47:38 PM java.util.prefs.WindowsPreferences WindowsRegOpenKey1
+WARNING: Trying to recreate Windows registry node Software\JavaSoft\Prefs\stm32_microxplorer at root 0xffffffff80000001.
+Dec 16, 2026 3:47:38 PM java.util.prefs.WindowsPreferences openKey
+WARNING: Could not open windows registry node Software\JavaSoft\Prefs\stm32_microxplorer at root 0xffffffff80000001. Windows RegOpenKey(...) returned error code 2.
+2026-12-16 15:47:38,988 [INFO] HomeAdPanel:117 - Auto-refresh data requested => check proxy status ongoing
+2026-12-16 15:47:39,005 [ERROR] WebUtils:658 - Updater is busy
+2026-12-16 15:47:39,005 [ERROR] HomeAdPanel:133 - Failed to refresh advertisement data
+2026-12-16 15:47:39,230 [INFO] DbMcusAds:53 - JSON generation date=Thu Sep 30 14:55:09 CST 2021 (1632984909247)
+2026-12-16 15:47:39,230 [ERROR] WebUtils:399 - Updater is busy
+2026-12-16 15:47:39,315 [WARN] DetailPanel:346 - Failed to get advertising image, set to default
+2026-12-16 15:47:39,681 [ERROR] WebUtils:399 - Updater is busy
+2026-12-16 15:47:39,686 [ERROR] WebUtils:399 - Updater is busy
+2026-12-16 15:47:39,686 [WARN] DetailPanel:346 - Failed to get advertising image, set to default
+2026-12-16 15:47:39,687 [ERROR] WebUtils:399 - Updater is busy
+2026-12-16 15:47:39,700 [ERROR] WebUtils:658 - Updater is busy
+2026-12-16 15:47:39,700 [WARN] ComparatorMD5DB:88 - Failed to refresh md5.xml
+2026-12-16 15:47:39,971 [INFO] MainFrame:215 - [MX] HOME_PANEL == 6690851079100
+2026-12-16 15:47:39,979 [INFO] MainFrame:590 - Register for checkConnection events
+2026-12-16 15:47:39,979 [INFO] FastPollingNetworkMonitor:182 - Apply proxy settings
+2026-12-16 15:47:39,980 [INFO] FastPollingNetworkMonitor:201 - Direct internet connection detected
+config load D:/À¶ÇÅ±­Á·Ï°/ÍùÄêÌâÁ·Ï°/16/16¹úÈü/tmp/cube/16_test/16_test.ioc
+2026-12-16 15:47:39,997 [INFO] FastPollingNetworkMonitor:158 - Register for checkConnection events
+2026-12-16 15:47:40,102 [INFO] MicroXplorer:468 - Change Database Path : 
+2026-12-16 15:47:40,103 [INFO] MicroXplorer:498 - Change Database Version : DB.6.0.180
+2026-12-16 15:47:40,120 [WARN] ThirdParty:874 - waiting for thirdparty lock release [close project]
+2026-12-16 15:47:41,224 [INFO] ServerAccessManage:452 - Complete download http(s) 200
+2026-12-16 15:47:41,225 [INFO] ServerAccessManage:509 - Download File PacksControlFlags.xml
+2026-12-16 15:47:41,436 [INFO] ServerAccessManage:452 - Complete download http(s) 200
+2026-12-16 15:47:41,436 [INFO] ServerAccessManage:509 - Download File cubemx.pidx
+2026-12-16 15:47:41,441 [WARN] MainUpdater:1211 - Updater busy. Cannot search thirdparties
+2026-12-16 15:47:41,441 [INFO] ThirdPartyUpdaterWithRetryManager:96 - Updater plugin is busy. [2/15]
+2026-12-16 15:47:41,683 [INFO] ServerAccessManage:452 - Complete download http(s) 200
+2026-12-16 15:47:41,684 [INFO] ServerAccessManage:509 - Download File STMicroelectronics.FP-ATR-ASTRA1.pdsc
+2026-12-16 15:47:42,220 [INFO] ServerAccessManage:452 - Complete download http(s) 200
+2026-12-16 15:47:42,220 [INFO] ServerAccessManage:509 - Download File STMicroelectronics.FP-ATR-SIGFOX1.pdsc
+2026-12-16 15:47:42,420 [INFO] ServerAccessManage:452 - Complete download http(s) 200
+2026-12-16 15:47:42,421 [INFO] ServerAccessManage:509 - Download File STMicroelectronics.FP-SNS-STBOX1.pdsc
+2026-12-16 15:47:42,718 [INFO] ServerAccessManage:452 - Complete download http(s) 200
+2026-12-16 15:47:42,718 [INFO] ServerAccessManage:509 - Download File STMicroelectronics.FP-SNS-FLIGHT1.pdsc
+2026-12-16 15:47:43,075 [INFO] ServerAccessManage:452 - Complete download http(s) 200
+2026-12-16 15:47:43,075 [INFO] ServerAccessManage:509 - Download File STMicroelectronics.FP-SNS-MOTENV1.pdsc
+2026-12-16 15:47:43,517 [INFO] ServerAccessManage:452 - Complete download http(s) 200
+2026-12-16 15:47:43,518 [INFO] ServerAccessManage:509 - Download File STMicroelectronics.FP-SNS-MOTENVWB1.pdsc
+2026-12-16 15:47:43,893 [INFO] ServerAccessManage:452 - Complete download http(s) 200
+2026-12-16 15:47:43,893 [INFO] ServerAccessManage:509 - Download File STMicroelectronics.FP-SNS-SMARTAG2.pdsc
+2026-12-16 15:47:44,051 [INFO] ServerAccessManage:452 - Complete download http(s) 200
+2026-12-16 15:47:44,051 [INFO] ServerAccessManage:509 - Download File STMicroelectronics.FP-SNS-STAIOTCFT.pdsc
+2026-12-16 15:47:44,316 [INFO] ServerAccessManage:452 - Complete download http(s) 200
+2026-12-16 15:47:44,316 [INFO] ServerAccessManage:509 - Download File STMicroelectronics.X-CUBE-AI.pdsc
+2026-12-16 15:47:44,454 [WARN] MainUpdater:1211 - Updater busy. Cannot search thirdparties
+2026-12-16 15:47:44,454 [INFO] ThirdPartyUpdaterWithRetryManager:96 - Updater plugin is busy. [3/15]
+2026-12-16 15:47:45,712 [INFO] ServerAccessManage:452 - Complete download http(s) 200
+2026-12-16 15:47:45,712 [INFO] ServerAccessManage:509 - Download File STMicroelectronics.X-CUBE-ALS.pdsc
+2026-12-16 15:47:46,024 [INFO] ServerAccessManage:452 - Complete download http(s) 200
+2026-12-16 15:47:46,024 [INFO] ServerAccessManage:509 - Download File STMicroelectronics.X-CUBE-BLE1.pdsc
+2026-12-16 15:47:47,457 [WARN] MainUpdater:1211 - Updater busy. Cannot search thirdparties
+2026-12-16 15:47:47,457 [INFO] ThirdPartyUpdaterWithRetryManager:96 - Updater plugin is busy. [4/15]
+2026-12-16 15:47:48,026 [ERROR] ServerAccessManage:1213 - Problem, file not found on Server
+2026-12-16 15:47:48,092 [INFO] ServerAccessManage:452 - Complete download http(s) 200
+2026-12-16 15:47:48,092 [INFO] ServerAccessManage:509 - Download File STMicroelectronics.X-CUBE-BLE2.pdsc
+2026-12-16 15:47:48,775 [INFO] ServerAccessManage:452 - Complete download http(s) 200
+2026-12-16 15:47:48,775 [INFO] ServerAccessManage:509 - Download File STMicroelectronics.X-CUBE-BLEMGR.pdsc
+2026-12-16 15:47:49,472 [ERROR] ServerAccessManage:1213 - Problem, file not found on Server
+2026-12-16 15:47:50,005 [INFO] ServerAccessManage:452 - Complete download http(s) 200
+2026-12-16 15:47:50,005 [INFO] ServerAccessManage:509 - Download File STMicroelectronics.X-CUBE-DISPLAY.pdsc
+2026-12-16 15:47:50,458 [WARN] MainUpdater:1211 - Updater busy. Cannot search thirdparties
+2026-12-16 15:47:50,459 [INFO] ThirdPartyUpdaterWithRetryManager:96 - Updater plugin is busy. [5/15]
+2026-12-16 15:47:50,525 [INFO] ServerAccessManage:452 - Complete download http(s) 200
+2026-12-16 15:47:50,526 [INFO] ServerAccessManage:509 - Download File STMicroelectronics.X-CUBE-DPOWER.pdsc
+2026-12-16 15:47:51,111 [ERROR] ServerAccessManage:1213 - Problem, file not found on Server
+2026-12-16 15:47:51,517 [ERROR] ServerAccessManage:1213 - Problem, file not found on Server
+2026-12-16 15:47:52,446 [ERROR] ServerAccessManage:1213 - Problem, file not found on Server
+2026-12-16 15:47:52,850 [ERROR] ServerAccessManage:1213 - Problem, file not found on Server
+2026-12-16 15:47:53,247 [ERROR] ServerAccessManage:1213 - Problem, file not found on Server
+2026-12-16 15:47:53,464 [WARN] MainUpdater:1211 - Updater busy. Cannot search thirdparties
+2026-12-16 15:47:53,464 [INFO] ThirdPartyUpdaterWithRetryManager:96 - Updater plugin is busy. [6/15]
+2026-12-16 15:47:53,661 [ERROR] ServerAccessManage:1213 - Problem, file not found on Server
+2026-12-16 15:47:54,585 [ERROR] ServerAccessManage:1213 - Problem, file not found on Server
+2026-12-16 15:47:55,527 [ERROR] ServerAccessManage:1213 - Problem, file not found on Server
+2026-12-16 15:47:55,953 [ERROR] ServerAccessManage:1213 - Problem, file not found on Server
+2026-12-16 15:47:56,355 [ERROR] ServerAccessManage:1213 - Problem, file not found on Server
+2026-12-16 15:47:56,478 [WARN] MainUpdater:1211 - Updater busy. Cannot search thirdparties
+2026-12-16 15:47:56,479 [INFO] ThirdPartyUpdaterWithRetryManager:96 - Updater plugin is busy. [7/15]
+2026-12-16 15:47:56,783 [ERROR] ServerAccessManage:1213 - Problem, file not found on Server
+2026-12-16 15:47:56,844 [INFO] ServerAccessManage:452 - Complete download http(s) 200
+2026-12-16 15:47:56,844 [INFO] ServerAccessManage:509 - Download File STMicroelectronics.X-CUBE-EEPRMA1.pdsc
+2026-12-16 15:47:57,960 [ERROR] ServerAccessManage:1213 - Problem, file not found on Server
+2026-12-16 15:47:58,599 [ERROR] ServerAccessManage:1213 - Problem, file not found on Server
+2026-12-16 15:47:59,312 [INFO] ServerAccessManage:452 - Complete download http(s) 200
+2026-12-16 15:47:59,312 [INFO] ServerAccessManage:509 - Download File STMicroelectronics.X-CUBE-FREERTOS.pdsc
+2026-12-16 15:47:59,492 [WARN] MainUpdater:1211 - Updater busy. Cannot search thirdparties
+2026-12-16 15:47:59,492 [INFO] ThirdPartyUpdaterWithRetryManager:96 - Updater plugin is busy. [8/15]
+2026-12-16 15:48:02,493 [WARN] MainUpdater:1211 - Updater busy. Cannot search thirdparties
+2026-12-16 15:48:02,494 [INFO] ThirdPartyUpdaterWithRetryManager:96 - Updater plugin is busy. [9/15]
+2026-12-16 15:48:05,131 [INFO] ServerAccessManage:452 - Complete download http(s) 200
+2026-12-16 15:48:05,131 [INFO] ServerAccessManage:509 - Download File STMicroelectronics.X-CUBE-GNSS1.pdsc
+2026-12-16 15:48:05,502 [WARN] MainUpdater:1211 - Updater busy. Cannot search thirdparties
+2026-12-16 15:48:05,502 [INFO] ThirdPartyUpdaterWithRetryManager:96 - Updater plugin is busy. [10/15]
+2026-12-16 15:48:06,989 [ERROR] ServerAccessManage:1213 - Problem, file not found on Server
+2026-12-16 15:48:07,920 [ERROR] ServerAccessManage:1213 - Problem, file not found on Server
+2026-12-16 15:48:08,514 [WARN] MainUpdater:1211 - Updater busy. Cannot search thirdparties
+2026-12-16 15:48:08,514 [INFO] ThirdPartyUpdaterWithRetryManager:96 - Updater plugin is busy. [11/15]
+2026-12-16 15:48:08,859 [ERROR] ServerAccessManage:1213 - Problem, file not found on Server
+2026-12-16 15:48:09,778 [ERROR] ServerAccessManage:1213 - Problem, file not found on Server
+2026-12-16 15:48:10,177 [ERROR] ServerAccessManage:1213 - Problem, file not found on Server
+2026-12-16 15:48:10,583 [ERROR] ServerAccessManage:1213 - Problem, file not found on Server
+2026-12-16 15:48:10,652 [INFO] ServerAccessManage:452 - Complete download http(s) 200
+2026-12-16 15:48:10,652 [INFO] ServerAccessManage:509 - Download File STMicroelectronics.X-CUBE-ISPU.pdsc
+2026-12-16 15:48:11,053 [INFO] ServerAccessManage:452 - Complete download http(s) 200
+2026-12-16 15:48:11,053 [INFO] ServerAccessManage:509 - Download File STMicroelectronics.X-CUBE-IPS.pdsc
+2026-12-16 15:48:11,509 [INFO] ServerAccessManage:452 - Complete download http(s) 200
+2026-12-16 15:48:11,509 [INFO] ServerAccessManage:509 - Download File STMicroelectronics.X-CUBE-MEMS1.pdsc
+2026-12-16 15:48:11,523 [WARN] MainUpdater:1211 - Updater busy. Cannot search thirdparties
+2026-12-16 15:48:11,523 [INFO] ThirdPartyUpdaterWithRetryManager:96 - Updater plugin is busy. [12/15]
+2026-12-16 15:48:14,535 [WARN] MainUpdater:1211 - Updater busy. Cannot search thirdparties
+2026-12-16 15:48:14,536 [INFO] ThirdPartyUpdaterWithRetryManager:96 - Updater plugin is busy. [13/15]
+2026-12-16 15:48:15,636 [INFO] ServerAccessManage:452 - Complete download http(s) 200
+2026-12-16 15:48:15,637 [INFO] ServerAccessManage:509 - Download File STMicroelectronics.X-CUBE-NFC4.pdsc
