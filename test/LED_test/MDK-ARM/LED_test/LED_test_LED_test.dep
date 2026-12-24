@@ -1,7 +1,7 @@
 Dependencies for Project 'LED_test', Target 'LED_test': (DO NOT MODIFY !)
 CompilerVersion: 5060960::V5.06 update 7 (build 960)::.\ARMCC
 F (startup_stm32g431xx.s)(0x6B2CEE80)(--cpu Cortex-M4.fp.sp -g --apcs=interwork -I.\RTE\_LED_test-ID:\Keil_v5\ARM\PACK\ARM\CMSIS\5.7.0\CMSIS\Core\Include--pd "__UVISION_VERSION SETA 534" --pd "_RTE_ SETA 1" --pd "STM32G431xx SETA 1" --pd "_RTE_ SETA 1"--list startup_stm32g431xx.lst --xref -o led_test\startup_stm32g431xx.o --depend led_test\startup_stm32g431xx.d)
-F (../Core/Src/main.c)(0x6B2D00AB)(--c99 -c --cpu Cortex-M4.fp.sp -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32G4xx_HAL_Driver/Inc -I ../Drivers/STM32G4xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32G4xx/Include -I ../Drivers/CMSIS/Include -I ..\bsp -I ..\app-I.\RTE\_LED_test-ID:\Keil_v5\ARM\PACK\ARM\CMSIS\5.7.0\CMSIS\Core\Include-D__UVISION_VERSION="534" -D_RTE_ -DSTM32G431xx -D_RTE_ -DUSE_HAL_DRIVER -DSTM32G431xx-o led_test\main.o --omf_browse led_test\main.crf --depend led_test\main.d)
+F (../Core/Src/main.c)(0x6B2D0C17)(--c99 -c --cpu Cortex-M4.fp.sp -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32G4xx_HAL_Driver/Inc -I ../Drivers/STM32G4xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32G4xx/Include -I ../Drivers/CMSIS/Include -I ..\bsp -I ..\app-I.\RTE\_LED_test-ID:\Keil_v5\ARM\PACK\ARM\CMSIS\5.7.0\CMSIS\Core\Include-D__UVISION_VERSION="534" -D_RTE_ -DSTM32G431xx -D_RTE_ -DUSE_HAL_DRIVER -DSTM32G431xx-o led_test\main.o --omf_browse led_test\main.crf --depend led_test\main.d)
 I (../Core/Inc/main.h)(0x6B2CEE7E)
 I (../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal.h)(0x6AF18348)
 I (../Core/Inc/stm32g4xx_hal_conf.h)(0x6B2CEE7E)
@@ -32,7 +32,7 @@ I (../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_pwr.h)(0x6AF18348)
 I (../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_pwr_ex.h)(0x6AF18348)
 I (../Core/Inc/gpio.h)(0x6B2CEE7E)
 I (..\bsp\bsp_key.h)(0x6B2CF4D8)
-I (..\bsp\bsp_led.h)(0x6B2CFDF9)
+I (..\bsp\bsp_led.h)(0x6B2D0BA1)
 F (../Core/Src/gpio.c)(0x6B2CEE7E)(--c99 -c --cpu Cortex-M4.fp.sp -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32G4xx_HAL_Driver/Inc -I ../Drivers/STM32G4xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32G4xx/Include -I ../Drivers/CMSIS/Include -I ..\bsp -I ..\app-I.\RTE\_LED_test-ID:\Keil_v5\ARM\PACK\ARM\CMSIS\5.7.0\CMSIS\Core\Include-D__UVISION_VERSION="534" -D_RTE_ -DSTM32G431xx -D_RTE_ -DUSE_HAL_DRIVER -DSTM32G431xx-o led_test\gpio.o --omf_browse led_test\gpio.crf --depend led_test\gpio.d)
 I (../Core/Inc/gpio.h)(0x6B2CEE7E)
 I (../Core/Inc/main.h)(0x6B2CEE7E)
@@ -545,8 +545,8 @@ I (../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_flash_ramfunc.h)(0x6AF18348
 I (../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_pwr.h)(0x6AF18348)
 I (../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_pwr_ex.h)(0x6AF18348)
 F (..\bsp\bsp_key.h)(0x6B2CF4D8)()
-F (..\bsp\bsp_led.c)(0x6B2CFDFD)(--c99 -c --cpu Cortex-M4.fp.sp -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32G4xx_HAL_Driver/Inc -I ../Drivers/STM32G4xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32G4xx/Include -I ../Drivers/CMSIS/Include -I ..\bsp -I ..\app-I.\RTE\_LED_test-ID:\Keil_v5\ARM\PACK\ARM\CMSIS\5.7.0\CMSIS\Core\Include-D__UVISION_VERSION="534" -D_RTE_ -DSTM32G431xx -D_RTE_ -DUSE_HAL_DRIVER -DSTM32G431xx-o led_test\bsp_led.o --omf_browse led_test\bsp_led.crf --depend led_test\bsp_led.d)
-I (..\bsp\bsp_led.h)(0x6B2CFDF9)
+F (..\bsp\bsp_led.c)(0x6B2D0BDB)(--c99 -c --cpu Cortex-M4.fp.sp -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32G4xx_HAL_Driver/Inc -I ../Drivers/STM32G4xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32G4xx/Include -I ../Drivers/CMSIS/Include -I ..\bsp -I ..\app-I.\RTE\_LED_test-ID:\Keil_v5\ARM\PACK\ARM\CMSIS\5.7.0\CMSIS\Core\Include-D__UVISION_VERSION="534" -D_RTE_ -DSTM32G431xx -D_RTE_ -DUSE_HAL_DRIVER -DSTM32G431xx-o led_test\bsp_led.o --omf_browse led_test\bsp_led.crf --depend led_test\bsp_led.d)
+I (..\bsp\bsp_led.h)(0x6B2D0BA1)
 I (../Core/Inc/main.h)(0x6B2CEE7E)
 I (../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal.h)(0x6AF18348)
 I (../Core/Inc/stm32g4xx_hal_conf.h)(0x6B2CEE7E)
@@ -575,4 +575,4 @@ I (../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_flash_ex.h)(0x6AF18348)
 I (../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_flash_ramfunc.h)(0x6AF18348)
 I (../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_pwr.h)(0x6AF18348)
 I (../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_pwr_ex.h)(0x6AF18348)
-F (..\bsp\bsp_led.h)(0x6B2CFDF9)()
+F (..\bsp\bsp_led.h)(0x6B2D0BA1)()

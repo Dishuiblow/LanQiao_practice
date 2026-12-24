@@ -90,39 +90,62 @@ int main(void)
   MX_GPIO_Init();
   /* USER CODE BEGIN 2 */
   uint8_t mode = key4;
-  LED_Display(LED_NONE);
+  LED_Reset(LED_NONE);
   /* USER CODE END 2 */
 
   /* Infinite loop */
-  while (1)
+while(1)
 {
-    /* USER CODE END WHILE */
-
-    /* USER CODE BEGIN 3 */
     uint8_t key = key_scan();
-    if(key != key_none)
+
+    // 判断是否切换模式
+    uint8_t changed = (key != key_none && key != mode);
+
+    if(changed)
     {
         mode = key;
     }
+
     switch(mode)
     {
         case key1:
-            LED_Flow();
+            if(changed)
+            {
+                LED_Reset(LED8);
+            }
+            else
+            {
+                LED_Flow();
+            }
             break;
 
         case key2:
-            LED_Display(LED1 | LED3 | LED5 | LED7);
+            if(changed)
+            {
+                LED_Reset(LED1 | LED3 | LED5 | LED7);
+            }
+            else
+            {
+                LED_Switch();
+            }
             break;
 
         case key3:
-            LED_Display(LED_ALL);
+            if(changed)
+            {
+                LED_Reset(LED_ALL);
+            }
+            else
+            {
+                LED_Flash();
+            }
             break;
 
         case key4:
-            LED_Display(LED_NONE);
-            break;
-
-        default:
+            if(changed)
+            {
+                LED_Reset(LED_NONE);
+            }
             break;
     }
 }

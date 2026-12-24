@@ -20,5 +20,8 @@
 
 void LED_Display(uint8_t led);
 void LED_Flow(void);
+void LED_Flash(void);
+void LED_Switch(void);
+void LED_Reset(uint8_t first);
 
 #endif
