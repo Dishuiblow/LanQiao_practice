@@ -98,7 +98,6 @@ targets:
         - ../Drivers/CMSIS/Device/ST/STM32G4xx/Include
         - ../Drivers/CMSIS/Include
         - ../app
-        - .
         - .cmsis/include
         - RTE/_16_test
       libList: []
