@@ -1,0 +1,66 @@
+[ INFO ] start building at 2026-12-25 21:34:05
+
+[ TOOL ] Component: ARM Compiler 5.06 update 7 (build 960)
+
+[ INFO ] file statistics (rebuild mode)
+
++---------+-----------+-----------+---------------+--------+
+| C Files | Cpp Files | Asm Files | Lib/Obj Files | Totals |
++---------+-----------+-----------+---------------+--------+
+| 23      | 0         | 1         | 0             | 24     |
++---------+-----------+-----------+---------------+--------+
+
+[ INFO ] start compiling (jobs: 12) ...
+
+>> [  4%] CC '../Core/Src/gpio.c'
+>> [  8%] CC '../Core/Src/stm32g4xx_hal_msp.c'
+>> [ 12%] CC '../Core/Src/stm32g4xx_it.c'
+>> [ 16%] CC '../Core/Src/main.c'
+>> [ 20%] CC '../Core/Src/system_stm32g4xx.c'
+>> [ 25%] CC '../Core/Src/usart.c'
+>> [ 29%] CC '../Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal.c'
+>> [ 33%] CC '../Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_cortex.c'
+>> [ 37%] CC '../Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_dma.c'
+>> [ 41%] CC '../Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_dma_ex.c'
+>> [ 45%] CC '../Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_exti.c'
+>> [ 50%] CC '../Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_flash.c'
+>> [ 54%] CC '../Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_flash_ex.c'
+>> [ 58%] CC '../Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_flash_ramfunc.c'
+>> [ 62%] CC '../Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_gpio.c'
+>> [ 66%] CC '../Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_pwr.c'
+>> [ 70%] CC '../Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_pwr_ex.c'
+>> [ 75%] CC '../Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_rcc.c'
+>> [ 79%] CC '../Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_rcc_ex.c'
+>> [ 83%] CC '../Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_uart.c'
+>> [ 87%] CC '../Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_uart_ex.c'
+>> [ 91%] AS 'startup_stm32g431xx.s'
+>> [ 95%] CC '../bsp/bsp_led.c'
+>> [100%] CC '../bsp/bsp_serial.c'
+
+[ INFO ] start linking ...
+
+Program Size: Code=9330 RO-data=570 RW-data=28 ZI-data=1780  
+
+
+Total RO  Size (Code + RO Data)                 9900 (   9.67kB)
+Total RW  Size (RW Data + ZI Data)              1808 (   1.77kB)
+Total ROM Size (Code + RO Data + RW Data)       9928 (   9.70kB)
+
+Section Memory Usage:
+
+  LR_IROM1 (0x08000000): [#                   ] 7.6%      9.7KB/128.0KB
+    - ER_IROM1 (0x08000000): [#                   ] 7.6%      9.7KB/128.0KB
+    - RW_IRAM1 (0x20000000): [#                   ] 5.5%      1.8KB/32.0KB
+
+[ INFO ] start outputting files ...
+
+>> output hex file		[done]
+
+file path: "build/UART_test/UART_test.hex"
+
+>> output s19 file		[done]
+
+file path: "build/UART_test/UART_test.s19"
+
+[ DONE ] build successfully !, elapsed time 0:0:24
+
