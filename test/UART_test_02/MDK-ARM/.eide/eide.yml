@@ -3,7 +3,9 @@ name: UART_test_02
 type: ARM
 deviceName: null
 packDir: null
-srcDirs: []
+srcDirs:
+  - ../BSP
+  - ../APP
 virtualFolder:
   name: <virtual_root>
   files: []
@@ -72,6 +74,8 @@ targets:
         - ../Drivers/CMSIS/Include
         - .cmsis/include
         - RTE/_UART_test_02
+        - ../APP
+        - ../BSP
       libList: []
     excludeList: []
     settings:

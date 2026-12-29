@@ -23,7 +23,8 @@
 
 /* Private includes ----------------------------------------------------------*/
 /* USER CODE BEGIN Includes */
-
+#include "bsp_key_fsm.h"
+#include "serial_task.h"
 /* USER CODE END Includes */
 
 /* Private typedef -----------------------------------------------------------*/
@@ -97,7 +98,8 @@ int main(void)
   while (1)
   {
     /* USER CODE END WHILE */
-
+    KEY_Scan();
+    serial_task();
     /* USER CODE BEGIN 3 */
   }
   /* USER CODE END 3 */

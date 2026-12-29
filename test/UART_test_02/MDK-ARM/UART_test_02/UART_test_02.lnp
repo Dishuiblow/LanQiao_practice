@@ -21,6 +21,8 @@
 "uart_test_02\stm32g4xx_hal_pwr.o"
 "uart_test_02\stm32g4xx_hal_cortex.o"
 "uart_test_02\system_stm32g4xx.o"
+"uart_test_02\bsp_key_fsm.o"
+"uart_test_02\serial_task.o"
 --strict --scatter "UART_test_02\UART_test_02.sct"
 --summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
 --info sizes --info totals --info unused --info veneers

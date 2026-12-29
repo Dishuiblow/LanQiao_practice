@@ -32,3 +32,5 @@ uart_test_02\main.o: ../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_uart.h
 uart_test_02\main.o: ../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_uart_ex.h
 uart_test_02\main.o: ../Core/Inc/usart.h
 uart_test_02\main.o: ../Core/Inc/gpio.h
+uart_test_02\main.o: ..\BSP\bsp_key_fsm.h
+uart_test_02\main.o: ..\APP\serial_task.h
