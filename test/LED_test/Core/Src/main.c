@@ -113,7 +113,7 @@ while(1)
         mode = LED_MODE_FLASH;
         LED_Reset(LED_ALL);
     }
-
+/*
     // KEY1松开，结束KEY1控制的灯效
     if(KEY_GetUp(KEY1) &&
        (mode == LED_MODE_ON || mode == LED_MODE_FLASH))
@@ -121,7 +121,7 @@ while(1)
         mode = LED_MODE_OFF;
         LED_Reset(LED_NONE);
     }
-
+*/
     // KEY2短按，启动流水灯
     if(KEY_Getshort(KEY2))
     {
