@@ -31,19 +31,19 @@ virtualFolder:
       folders:
         - name: STM32G4xx_HAL_Driver
           files:
-            - path: C:/Users/13608/STM32Cube/Repository/STM32Cube_FW_G4_V1.6.3/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_pwr_ex.c
-            - path: C:/Users/13608/STM32Cube/Repository/STM32Cube_FW_G4_V1.6.3/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal.c
-            - path: C:/Users/13608/STM32Cube/Repository/STM32Cube_FW_G4_V1.6.3/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_rcc.c
-            - path: C:/Users/13608/STM32Cube/Repository/STM32Cube_FW_G4_V1.6.3/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_rcc_ex.c
-            - path: C:/Users/13608/STM32Cube/Repository/STM32Cube_FW_G4_V1.6.3/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_flash.c
-            - path: C:/Users/13608/STM32Cube/Repository/STM32Cube_FW_G4_V1.6.3/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_flash_ex.c
-            - path: C:/Users/13608/STM32Cube/Repository/STM32Cube_FW_G4_V1.6.3/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_flash_ramfunc.c
-            - path: C:/Users/13608/STM32Cube/Repository/STM32Cube_FW_G4_V1.6.3/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_gpio.c
-            - path: C:/Users/13608/STM32Cube/Repository/STM32Cube_FW_G4_V1.6.3/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_exti.c
-            - path: C:/Users/13608/STM32Cube/Repository/STM32Cube_FW_G4_V1.6.3/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_dma.c
-            - path: C:/Users/13608/STM32Cube/Repository/STM32Cube_FW_G4_V1.6.3/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_dma_ex.c
-            - path: C:/Users/13608/STM32Cube/Repository/STM32Cube_FW_G4_V1.6.3/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_pwr.c
-            - path: C:/Users/13608/STM32Cube/Repository/STM32Cube_FW_G4_V1.6.3/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_cortex.c
+            - path: C:\Users\13608\STM32Cube\Repository\STM32Cube_FW_G4_V1.6.3\Drivers\STM32G4xx_HAL_Driver\Src\stm32g4xx_hal_pwr_ex.c
+            - path: C:\Users\13608\STM32Cube\Repository\STM32Cube_FW_G4_V1.6.3\Drivers\STM32G4xx_HAL_Driver\Src\stm32g4xx_hal.c
+            - path: C:\Users\13608\STM32Cube\Repository\STM32Cube_FW_G4_V1.6.3\Drivers\STM32G4xx_HAL_Driver\Src\stm32g4xx_hal_rcc.c
+            - path: C:\Users\13608\STM32Cube\Repository\STM32Cube_FW_G4_V1.6.3\Drivers\STM32G4xx_HAL_Driver\Src\stm32g4xx_hal_rcc_ex.c
+            - path: C:\Users\13608\STM32Cube\Repository\STM32Cube_FW_G4_V1.6.3\Drivers\STM32G4xx_HAL_Driver\Src\stm32g4xx_hal_flash.c
+            - path: C:\Users\13608\STM32Cube\Repository\STM32Cube_FW_G4_V1.6.3\Drivers\STM32G4xx_HAL_Driver\Src\stm32g4xx_hal_flash_ex.c
+            - path: C:\Users\13608\STM32Cube\Repository\STM32Cube_FW_G4_V1.6.3\Drivers\STM32G4xx_HAL_Driver\Src\stm32g4xx_hal_flash_ramfunc.c
+            - path: C:\Users\13608\STM32Cube\Repository\STM32Cube_FW_G4_V1.6.3\Drivers\STM32G4xx_HAL_Driver\Src\stm32g4xx_hal_gpio.c
+            - path: C:\Users\13608\STM32Cube\Repository\STM32Cube_FW_G4_V1.6.3\Drivers\STM32G4xx_HAL_Driver\Src\stm32g4xx_hal_exti.c
+            - path: C:\Users\13608\STM32Cube\Repository\STM32Cube_FW_G4_V1.6.3\Drivers\STM32G4xx_HAL_Driver\Src\stm32g4xx_hal_dma.c
+            - path: C:\Users\13608\STM32Cube\Repository\STM32Cube_FW_G4_V1.6.3\Drivers\STM32G4xx_HAL_Driver\Src\stm32g4xx_hal_dma_ex.c
+            - path: C:\Users\13608\STM32Cube\Repository\STM32Cube_FW_G4_V1.6.3\Drivers\STM32G4xx_HAL_Driver\Src\stm32g4xx_hal_pwr.c
+            - path: C:\Users\13608\STM32Cube\Repository\STM32Cube_FW_G4_V1.6.3\Drivers\STM32G4xx_HAL_Driver\Src\stm32g4xx_hal_cortex.c
           folders: []
         - name: CMSIS
           files:
@@ -70,7 +70,6 @@ targets:
         - C:/Users/13608/STM32Cube/Repository/STM32Cube_FW_G4_V1.6.3/Drivers/CMSIS/Include
         - .cmsis/include
         - RTE/_bsp_key
-        - ../bsp
       libList: []
     excludeList: []
     settings:

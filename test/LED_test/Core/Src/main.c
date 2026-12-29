@@ -19,7 +19,7 @@
 /* Includes ------------------------------------------------------------------*/
 #include "main.h"
 #include "gpio.h"
-#include "bsp_key.h"
+#include "bsp_key_fsm.h"
 #include "bsp_led.h"
 
 /* Private includes ----------------------------------------------------------*/
@@ -89,63 +89,69 @@ int main(void)
   /* Initialize all configured peripherals */
   MX_GPIO_Init();
   /* USER CODE BEGIN 2 */
-  uint8_t mode = key4;
+  LED_Mode_t mode = LED_MODE_OFF;
   LED_Reset(LED_NONE);
   /* USER CODE END 2 */
 
   /* Infinite loop */
 while(1)
 {
-    uint8_t key = key_scan();
+    KEY_Scan();
 
-    // 判断是否切换模式
-    uint8_t changed = (key != key_none && key != mode);
+    /* 第一部分：按键控制模式切换 */
 
-    if(changed)
+    // KEY1按下，LED1点亮
+    if(KEY_GetDown(KEY1))
     {
-        mode = key;
+        mode = LED_MODE_ON;
+        LED_Reset(LED1);
     }
+
+    // KEY1长按，全部闪烁
+    if(KEY_Getlong(KEY1))
+    {
+        mode = LED_MODE_FLASH;
+        LED_Reset(LED_ALL);
+    }
+
+    // KEY1松开，结束KEY1控制的灯效
+    if(KEY_GetUp(KEY1) &&
+       (mode == LED_MODE_ON || mode == LED_MODE_FLASH))
+    {
+        mode = LED_MODE_OFF;
+        LED_Reset(LED_NONE);
+    }
+
+    // KEY2短按，启动流水灯
+    if(KEY_Getshort(KEY2))
+    {
+        mode = LED_MODE_FLOW;
+        LED_Reset(LED8);
+    }
+
+    // KEY2长按，全部熄灭
+    if(KEY_Getlong(KEY2))
+    {
+        mode = LED_MODE_OFF;
+        LED_Reset(LED_NONE);
+    }
+
+    /* 第二部分：持续执行当前模式 */
 
     switch(mode)
     {
-        case key1:
-            if(changed)
-            {
-                LED_Reset(LED8);
-            }
-            else
-            {
-                LED_Flow();
-            }
+        case LED_MODE_OFF:
             break;
 
-        case key2:
-            if(changed)
-            {
-                LED_Reset(LED1 | LED3 | LED5 | LED7);
-            }
-            else
-            {
-                LED_Switch();
-            }
+        case LED_MODE_ON:
             break;
 
-        case key3:
-            if(changed)
-            {
-                LED_Reset(LED_ALL);
-            }
-            else
-            {
-                LED_Flash();
-            }
+        case LED_MODE_FLASH:
+            LED_Flash();
             break;
 
-        case key4:
-            if(changed)
-            {
-                LED_Reset(LED_NONE);
-            }
+        case LED_MODE_FLOW:
+            LED_Flow();
             break;
     }
 }

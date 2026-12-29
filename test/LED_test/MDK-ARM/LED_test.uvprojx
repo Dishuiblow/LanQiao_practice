@@ -518,6 +518,16 @@
               <FileType>5</FileType>
               <FilePath>..\bsp\bsp_led.h</FilePath>
             </File>
+            <File>
+              <FileName>bsp_key_fsm.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>..\bsp\bsp_key_fsm.c</FilePath>
+            </File>
+            <File>
+              <FileName>bsp_key_fsm.h</FileName>
+              <FileType>5</FileType>
+              <FilePath>..\bsp\bsp_key_fsm.h</FilePath>
+            </File>
           </Files>
         </Group>
         <Group>

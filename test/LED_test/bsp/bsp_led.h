@@ -18,6 +18,15 @@
 #define LED_NONE 0x00
 #define LED_ALL 0xFF 
 
+typedef enum
+{
+    LED_MODE_OFF,
+    LED_MODE_ON,
+    LED_MODE_FLASH,
+    LED_MODE_FLOW
+
+} LED_Mode_t;
+
 void LED_Display(uint8_t led);
 void LED_Flow(void);
 void LED_Flash(void);
