@@ -17,7 +17,11 @@
 #define QUEUE_SIZE 32u
 static volatile uint8_t queue[QUEUE_SIZE];
 static volatile uint8_t head, tail;
-static uint8_t rx_data;
+#define RX_SIZE 128u
+
+static volatile uint8_t rx_buf[RX_SIZE];
+static unsigned rd = 0;
+
 
 static void queue_result(uint8_t km)
 {
@@ -61,15 +65,46 @@ static void parse_byte(uint8_t ch)
         invalid = 1;
     }
 }
+
+static void serial_poll_rx(void)
+{
+    unsigned wr;
+
+    // 获取DMA当前写入位置
+    wr = (RX_SIZE -
+          __HAL_DMA_GET_COUNTER(huart1.hdmarx))
+          % RX_SIZE;
+
+    // 处理所有尚未读取的数据
+    while (rd != wr)
+    {
+        // 结果队列已满，暂时停止解析
+        if ((head + 1u) % QUEUE_SIZE == tail)
+        {
+            break;
+        }
+
+        // 逐字节解析
+        parse_byte(rx_buf[rd]);
+
+        // 移动读取位置
+        rd = (rd + 1u) % RX_SIZE;
+    }
+}
+
 void serial_init(void)
 {
-    HAL_UART_Receive_IT(&huart1, &rx_data, 1);
+    rd = 0;
+
+    if (HAL_UART_Receive_DMA(&huart1,
+                             (uint8_t *)rx_buf,
+                             RX_SIZE) != HAL_OK)
+    {
+        Error_Handler();
+    }
 }
-void HAL_UART_RxCpltCallback(UART_HandleTypeDef *huart)
 {
-    if (huart != &huart1) return;
-    parse_byte(rx_data);
-    HAL_UART_Receive_IT(huart, &rx_data, 1);
+    HAL_UART_Receive_IT(&huart1, &rx_data, 1);
 }
 static void taxi_show(unsigned km)
 {
@@ -89,6 +124,8 @@ void serial_task(void)
 {
     static const uint8_t error_msg[] = "ERROR\r\n";
     uint8_t km;
+
+    serial_poll_rx();
 
     if (head == tail) return;
     km = queue[tail];
